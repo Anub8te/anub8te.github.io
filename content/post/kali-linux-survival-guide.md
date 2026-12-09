@@ -3,6 +3,7 @@ date = '2026-12-09T14:00:00+02:00'
 draft = false
 title = 'Kali Linux survival guide: setup, commands, root, and fixing the usual problems'
 description = 'A practical guide to using Kali Linux: first steps, essential commands, enabling the root account, and fixes for the most common errors.'
+cover = "images/kali-linux-survival.webp"
 categories = ['Notes']
 tags = ['Kali', 'Linux', 'Guide']
 +++
