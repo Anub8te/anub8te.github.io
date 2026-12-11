@@ -1,0 +1,9 @@
+{{- with site.Taxonomies.series -}}
+{{- range first 1 .ByCount -}}
+{{- $parts := sort .Pages "Params.series_order" -}}
+<section class="cve-console series-console"><h2>START HERE</h2>
+<p class="series-console-title">{{ .Page.LinkTitle }}</p>
+<ol>{{ range $parts }}<li><a href="{{ .RelPermalink }}"><span>{{ .Title }}</span></a></li>{{ end }}</ol>
+<a class="console-footer" href="{{ .Page.RelPermalink }}">READ IN ORDER {{ partial "icon.html" "arrow" }}</a></section>
+{{- end -}}
+{{- end -}}

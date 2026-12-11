@@ -1,0 +1,4 @@
+{{ define "main" }}
+<article class="wrap interior article-page cheatsheet-page"><header class="page-heading"><span class="eyebrow">QUICK REFERENCE</span><h1>{{ .Title }}<span class="accent">.</span></h1><p>{{ .Description }}</p></header>
+<div class="article-layout"><div class="article-main"><div class="prose" id="article-content">{{ .Content }}</div></div><aside class="article-sidebar"><details class="toc" open><summary>On this page {{ partial "icon.html" "book" }}</summary>{{ .TableOfContents }}</details><a class="back-to-top text-link" href="#top">Back to top ↑</a></aside></div></article>
+{{ end }}

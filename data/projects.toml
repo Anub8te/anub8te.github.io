@@ -1,0 +1,7 @@
+# Your tools and scripts. Add `url` when the code is public; remove an entry to hide it.
+# The Projects link in the menu appears only while this list has entries.
+[[entries]]
+name = 'Telegram downloader bot'
+status = 'Building'
+description = 'A Telegram bot that saves videos from TikTok, Instagram and similar sites without the watermark. Send a link, get the file back.'
+stack = ['Python', 'Telegram Bot API']

@@ -1,0 +1,5 @@
+{{ define "main" }}
+<div class="wrap interior projects-page"><header class="page-heading"><span class="eyebrow">THE WORKBENCH</span><h1>{{ .Title }}<span class="accent">.</span></h1><p>{{ .Description }}</p></header>
+<ul class="project-list">{{ range site.Data.projects.entries }}<li class="project"><div class="project-head"><h2>{{ .name }}</h2>{{ with .status }}<span class="project-status">{{ . }}</span>{{ end }}</div><p>{{ .description }}</p>{{ with .stack }}<div class="tags">{{ range . }}<span>{{ . }}</span>{{ end }}</div>{{ end }}{{ with .url }}<a class="text-link" href="{{ . }}">View the code {{ partial "icon.html" "external" }}</a>{{ end }}</li>{{ end }}</ul>
+{{ .Content }}</div>
+{{ end }}

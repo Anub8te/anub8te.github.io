@@ -10,6 +10,10 @@ summaryLength = 30
 [taxonomies]
   category = 'categories'
   tag = 'tags'
+<<<<<<< HEAD
+=======
+  series = 'series'
+>>>>>>> 0bf2e35 (Initial commit)
 [params]
   author = 'Anub8te'
   description = 'Anub8te — aspiring exploit developer focused on exploit development and reverse engineering.'
@@ -22,6 +26,18 @@ summaryLength = 30
   ctftime = ''
   hackthebox = ''
   tryhackme = ''
+<<<<<<< HEAD
+=======
+# Google Search Console: paste only the content value of the HTML-tag method.
+  googleSiteVerification = ''
+# Comments via giscus (GitHub Discussions). Fill all four from https://giscus.app
+# and the comment box appears under every post. Empty = hidden.
+[params.giscus]
+  repo = ''
+  repoId = ''
+  category = ''
+  categoryId = ''
+>>>>>>> 0bf2e35 (Initial commit)
 [markup.goldmark.renderer]
   unsafe = false
 [markup.highlight]

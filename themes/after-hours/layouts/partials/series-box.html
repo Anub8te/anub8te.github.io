@@ -1,0 +1,10 @@
+{{- with .GetTerms "series" -}}
+{{- $term := index . 0 -}}
+{{- $parts := sort $term.Pages "Params.series_order" -}}
+{{- $current := $.RelPermalink -}}
+{{- $n := 0 -}}{{- range $i, $p := $parts -}}{{- if eq $p.RelPermalink $current -}}{{- $n = add $i 1 -}}{{- end -}}{{- end -}}
+<details class="series-box"{{ if le (len $parts) 6 }} open{{ end }}>
+  <summary><span class="series-label">{{ partial "icon.html" "book" }} <a href="{{ $term.RelPermalink }}">{{ $term.LinkTitle }}</a></span><span class="series-count">Part {{ $n }} of {{ len $parts }}</span></summary>
+  <ol class="series-parts">{{ range $parts }}<li{{ if eq .RelPermalink $current }} class="is-current"{{ end }}>{{ if eq .RelPermalink $current }}<span aria-current="page">{{ .Title }}</span>{{ else }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}</li>{{ end }}</ol>
+</details>
+{{- end -}}
