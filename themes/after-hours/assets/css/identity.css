@@ -252,8 +252,6 @@ body{background-image:linear-gradient(var(--color-bg),color-mix(in srgb,var(--co
 .post-card .tags a{position:relative;z-index:2}
 .post-card-link:focus-visible::after{outline:2px solid var(--color-primary);outline-offset:3px}
 .post-card:has(.post-card-link:active){border-color:var(--color-primary)}
-<<<<<<< HEAD
-=======
 
 /* Series: reading-order box inside articles and the home "Start here" panel. */
 .series-box{border:1px solid var(--color-border);border-radius:6px;background:var(--color-raised);margin:0 0 28px;font-family:var(--font-mono)}
@@ -307,4 +305,3 @@ body{background-image:linear-gradient(var(--color-bg),color-mix(in srgb,var(--co
 .comments{margin:48px 0 8px;padding-top:32px;border-top:1px solid var(--color-border)}
 .comments h2{margin:0 0 6px;font-size:24px}
 .comments .meta{margin:0 0 22px;font-size:12px}
->>>>>>> 0bf2e35 (Initial commit)

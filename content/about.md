@@ -5,11 +5,6 @@ date: 2026-01-27T00:00:00+00:00
 layout: about
 ---
 
-<<<<<<< HEAD
-I'm **Anub8te** (`Anub8x`), an aspiring exploit developer interested in exploit development, reverse engineering, and understanding software at a low level.
-
-This site is a personal space for my profile, security research, and projects. More links and team details will be added over time.
-=======
 I'm **Anub8te** (`Anub8x`). I want to understand software at the level where it breaks: how memory is laid out, why a crash happens, and how that crash can turn into control. Exploit development and reverse engineering are where I'm headed.
 
 I'm at the start of that road, and this site is my logbook for it. I write down what I learn as I learn it, including the setup, the mistakes, and the fixes, so the next person starting out has a clearer path than I did.
@@ -23,4 +18,3 @@ I'm at the start of that road, and this site is my logbook for it. I write down 
 ## How I work
 
 Everything I test runs in my own isolated lab, on systems I own or have permission to test. If something in an entry is wrong or out of date, tell me and I'll fix it.
->>>>>>> 0bf2e35 (Initial commit)

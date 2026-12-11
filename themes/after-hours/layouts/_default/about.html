@@ -12,11 +12,7 @@
       <div class="about-pills"><span>Anub8x</span><span>Exploit Development & Reverse Engineering</span></div>
     </div>
     <div class="about-portrait">
-<<<<<<< HEAD
-      <img src="{{ "avatar/avatar.jpg" | relURL }}" alt="Anub8x avatar: a person seen from behind in a dark FBI jacket" width="736" height="890">
-=======
       <img src="{{ "avatar/avatar.jpg" | relURL }}" alt="Anub8x avatar: a faceless silhouette in a surveillance-lit stairwell" width="736" height="736">
->>>>>>> 0bf2e35 (Initial commit)
       <div class="portrait-caption meta"><span>Anub8x</span><span lang="ja">冒険の途中</span></div>
     </div>
   </header>
@@ -30,11 +26,7 @@
         <div class="resume-heading"><span class="resume-index" aria-hidden="true">01 /</span><h2 id="resume-focus-title">Where I dig.</h2><span class="resume-jp" lang="ja" aria-hidden="true">探究</span></div>
         <div class="focus-grid">{{ range $profile.focus }}<div class="focus-tile">{{ partial "icon.html" .icon }}<h3>{{ .title }}</h3><p>{{ .description }}</p></div>{{ end }}</div>
       </section>
-<<<<<<< HEAD
-      <section class="resume-findings" aria-labelledby="resume-findings-title">
-=======
       {{ if $records }}<section class="resume-findings" aria-labelledby="resume-findings-title">
->>>>>>> 0bf2e35 (Initial commit)
         <div class="resume-heading"><span class="resume-index" aria-hidden="true">02 /</span><h2 id="resume-findings-title">Research on record.</h2><span class="resume-jp" lang="ja" aria-hidden="true">発見</span></div>
         <p class="resume-section-note">Discovered, analyzed, and responsibly disclosed.</p>
         <ul class="resume-records">
@@ -43,15 +35,6 @@
           {{ else }}<li class="resume-record-empty">Public disclosures will appear here.</li>{{ end }}
         </ul>
         <a class="resume-more" href="{{ "cves/" | relURL }}">Explore the disclosures {{ partial "icon.html" "arrow" }}</a>
-<<<<<<< HEAD
-      </section>
-    </div>
-    <aside class="resume-rail" aria-label="Community and personal details">
-      <section class="resume-community" aria-labelledby="resume-community-title">
-        <span class="eyebrow">TEAM</span><h2 id="resume-community-title">The crew.</h2>
-        <ul class="resume-roles">{{ range site.Data.team.members }}<li><h3>{{ .name }}</h3>{{ with .role }}<span class="role-organization">{{ . }}</span>{{ end }}{{ with .link }}<p><a href="{{ . }}">Profile</a></p>{{ end }}</li>{{ else }}<li><h3>Team roster</h3><p>Team members will be added here.</p></li>{{ end }}</ul>
-      </section>
-=======
       </section>{{ end }}
     </div>
     <aside class="resume-rail" aria-label="Community and personal details">
@@ -59,7 +42,6 @@
         <span class="eyebrow">TEAM</span><h2 id="resume-community-title">The crew.</h2>
         <ul class="resume-roles">{{ range site.Data.team.members }}<li><h3>{{ .name }}</h3>{{ with .role }}<span class="role-organization">{{ . }}</span>{{ end }}{{ with .link }}<p><a href="{{ . }}">Profile</a></p>{{ end }}</li>{{ else }}<li><h3>Team roster</h3><p>Team members will be added here.</p></li>{{ end }}</ul>
       </section>{{ end }}
->>>>>>> 0bf2e35 (Initial commit)
       <section class="resume-connect" aria-labelledby="resume-connect-title">
         <span class="eyebrow">OPEN A CONVERSATION</span><h2 id="resume-connect-title">Compare notes?</h2>
         <div class="resume-socials">

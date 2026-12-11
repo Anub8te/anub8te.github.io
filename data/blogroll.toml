@@ -1,0 +1,11 @@
+# Sites you actually read and would recommend, not an exhaustive directory.
+# color is one of: mint, amber, rust, blue, lavender (matches the badge style).
+# The Blogroll link in the menu appears only while this list has entries.
+#
+# [[sites]]
+# name = 'Site name'
+# url = 'https://example.com/'
+# label = 'SHORT TAG'
+# description = 'One sentence on why it is worth reading.'
+# kind = 'Security research'
+# color = 'mint'

@@ -1,20 +1,20 @@
 # Edit the short introduction in content/about.md.
-# Findings come automatically from data/advisories.toml and data/cves.toml.
+# Findings come automatically from data/cves.toml. Team roster: data/team.toml.
 [[focus]]
-title = 'Vulnerability research'
-icon = 'search'
-description = 'Following unexpected behavior back to the assumption that broke.'
-[[focus]]
-title = 'Binary exploitation'
+title = 'Exploit Development'
 icon = 'code'
-description = 'Memory, primitives, and the details hiding below the abstraction.'
+description = 'Turning a crash into something that proves control, one primitive at a time.'
 [[focus]]
-title = 'Fuzzing'
+title = 'Reverse Engineering'
+icon = 'search'
+description = 'Taking a binary apart until the logic it was hiding makes sense.'
+[[focus]]
+title = 'Linux Internals'
 icon = 'folder'
-description = 'Interesting inputs. Strange crashes. A debugger waiting nearby.'
+description = 'How the kernel, processes, and memory actually fit together underneath.'
 [off_duty]
 title = 'Save point.'
-description = 'Outside security research, I enjoy games, anime, and learning new things.'
-interests = ['Anime', 'Games', 'Learning']
+description = 'CTFs, shooter games, and whatever new rabbit hole shows up this week. If it is worth learning, it is worth the late night.'
+interests = ['CTFs', 'Shooter games', 'Reverse engineering for fun', 'Learning something new']
 japanese = 'まだ、冒険の途中。'
 translation = 'Still in the middle of the adventure.'

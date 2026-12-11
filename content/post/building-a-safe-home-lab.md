@@ -3,14 +3,10 @@ date = '2026-12-09T16:00:00+02:00'
 draft = false
 title = 'Building a safe home lab: VMs, snapshots, and isolated networking'
 description = 'How to set up a security lab you can break on purpose without risking your real machine or network.'
-<<<<<<< HEAD
-categories = ['Notes']
-=======
 cover = "images/home-lab-isolation.webp"
 categories = ['Notes']
 series = ['Security from A to Z']
 series_order = 3
->>>>>>> 0bf2e35 (Initial commit)
 tags = ['Lab', 'Virtualization', 'Setup']
 +++
 

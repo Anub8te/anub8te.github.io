@@ -1,3 +1,62 @@
-# Add friend groups and buttons here when ready. The section is intentionally empty.
+# Homepage 88x31 shelf. Group and button order match the order below.
 title = 'Friends & stuff'
-groups = []
+
+[[groups]]
+title = 'Tools I use'
+
+[[groups.buttons]]
+name = 'Neovim'
+image = 'https://matdoes.dev/buttons/i/53e926b81ece9dfc2b3e5ccc2bcdbbb7.gif'
+animated = true
+url = 'https://neovim.io/'
+
+[[groups.buttons]]
+name = 'Python'
+image = 'https://matdoes.dev/buttons/i/5d0a654ae48fc72716676fd96ef86d9c.gif'
+animated = true
+url = 'https://www.python.org/'
+
+[[groups.buttons]]
+name = 'Hugo'
+image = 'https://matdoes.dev/buttons/i/26c8c135c614529bfa77860a5aee117f.png'
+url = 'https://gohugo.io/'
+
+[[groups.buttons]]
+name = 'IDA Pro'
+image = 'https://matdoes.dev/buttons/i/4723ab88ffebb29db3a91fe96d4f681d.png'
+url = 'https://hex-rays.com/ida-pro'
+
+[[groups.buttons]]
+name = 'Kali Linux'
+image = 'images/buttons/kali-linux.png'
+url = 'https://www.kali.org/'
+
+[[groups.buttons]]
+name = 'Wireshark'
+image = 'images/buttons/wireshark.png'
+url = 'https://www.wireshark.org/'
+
+[[groups.buttons]]
+name = 'GDB + pwndbg'
+image = 'images/buttons/gdb-pwndbg.png'
+url = 'https://github.com/pwndbg/pwndbg'
+
+[[groups]]
+title = 'Random stuff'
+
+[[groups.buttons]]
+name = 'Anub8te on GitHub'
+image = 'https://matdoes.dev/buttons/i/b23e9d42f0d9f97d97e1ea41e6434af5.gif'
+site_param = 'github'
+
+[[groups.buttons]]
+name = 'Linux kernel source code'
+image = 'https://matdoes.dev/buttons/i/b105790f39ba840532a2604c7bc6bf0a.gif'
+animated = true
+url = 'https://github.com/torvalds/linux'
+
+[[groups.buttons]]
+name = 'Subscribe to this blog via RSS'
+image = 'https://matdoes.dev/buttons/i/5b0cfc1c30472c5590d9af01e67b8499.gif'
+animated = true
+url = '/index.xml'

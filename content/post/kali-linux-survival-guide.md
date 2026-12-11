@@ -5,11 +5,8 @@ title = 'Kali Linux survival guide: setup, commands, root, and fixing the usual 
 description = 'A practical guide to using Kali Linux: first steps, essential commands, enabling the root account, and fixes for the most common errors.'
 cover = "images/kali-linux-survival.webp"
 categories = ['Notes']
-<<<<<<< HEAD
-=======
 series = ['Security from A to Z']
 series_order = 2
->>>>>>> 0bf2e35 (Initial commit)
 tags = ['Kali', 'Linux', 'Guide']
 +++
 
